@@ -1,0 +1,14 @@
+{
+  "name": "Nova Rush",
+  "short_name": "Nova Rush",
+  "description": "Ein 3D-Endless-Runner auf drei Spuren.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0a2b",
+  "theme_color": "#0c0a2b",
+  "icons": [
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
